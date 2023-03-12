@@ -1,3 +1,3 @@
 # Contáctame 
 
-[Escríbame aquí](Contact)
+Escríbame aquí
